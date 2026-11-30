@@ -19540,7 +19540,7 @@
     "sn": "Službeni glasnik Grada Čakovca 5/2023 (obuhvaća 5/05, 1/09, 4/11, 6/14, 1/16, 3/16, 1/17 i 2/23)",
     "url": "https://www.cakovec.hr/prostorni-planovi-grad-cakovec/",
     "pdf": "https://www.cakovec.hr/sluzbeni-glasnik-br-5-2023/",
-    "status": "na snazi; transformirani PPUG Čakovca (Sl. glasnik Grada Čakovca 7/26) za grad Čakovec upućuje na GUP i ostavlja ga na snazi (čl. 40., 46. PPUG-a)",
+    "status": "na snazi prema čl. 40. i 46. transformiranog PPUG-a Čakovca: namjenu za grad određuje GUP, a GUP ostaje na snazi u dijelovima koji su u skladu s PPUG-om (čl. 46. navodi GUP s izmjenama do 1/17; izmjene 2/23 obuhvaćene su pročišćenim tekstom). Broj glasnika transformiranog PPUG-a (7/26) prema državnom katalogu (eKatalog MGIPU).",
     "provjera": "Čl. 3., 61.–87., 140.–160. pročišćenog teksta GUP-a i čl. 40., 46. odredbi transformiranog PPUG-a (PDF-ovi koje je korisnik preuzeo, tekst izvučen strojno), 30. 11. 2026.",
     "pravna_provjera": {
      "status": "NIJE_POTVRDENO",
@@ -20152,7 +20152,6 @@
      "regulacija": {
       "clanak": "78.",
       "ostale": 5,
-      "razvrstane": 10,
       "opis": "obvezni građevinski pravac u pravilu 5 m od regulacijskog pravca, najviše 10 m; u izgrađenim dijelovima prema susjednim građevinama",
       "txt": "Obvezni građevinski pravac na građevnim česticama stambene namjene udaljen je, u pravilu, 5 m od regulacijskog pravca."
      },
@@ -20330,7 +20329,6 @@
    "regulacija": {
     "clanak": "78.",
     "ostale": 5,
-    "razvrstane": 10,
     "opis": "obvezni građevinski pravac u pravilu 5 m od regulacijskog pravca, najviše 10 m; u izgrađenim dijelovima prema susjednim građevinama",
     "txt": "Obvezni građevinski pravac na građevnim česticama stambene namjene udaljen je, u pravilu, 5 m od regulacijskog pravca."
    },
@@ -20370,7 +20368,7 @@
     "sn": "pročišćeni tekst 2019. (Sl. vjesnik ŠKŽ 2/04 … 6/16, Sl. glasnik Općine Murter-Kornati 1/17 … 8/18); V. i VI. izmjene (Sl. glasnik 7/20 i 5/20) ne mijenjaju odredbe",
     "url": "https://murter.hr/prostorno-planiranje/prostorni-plan/",
     "pdf": "https://murter.hr/wp-content/uploads/2025/01/PPUO-Murter-Kornati-PROCISCENI-TEKST-2019.pdf",
-    "status": "na snazi; VII. i VIII. izmjene su u izradi",
+    "status": "na snazi; prema stranici Općine u izradi su VII. i VIII. izmjene (odluka o izradi VIII. izmjena: Sl. glasnik 5/20)",
     "provjera": "Čl. 21.–38., 95.–102. pročišćenog teksta; odluke o V. i VI. izmjenama (Sl. glasnik 7/20, 5/20: „Planom se ne mijenjaju Odredbe za provedbu”), PDF-ovi koje je korisnik preuzeo, 30. 11. 2026.",
     "pravna_provjera": {
      "status": "NIJE_POTVRDENO",
@@ -20928,10 +20926,6 @@
     [
      "dvoj",
      "dvojna"
-    ],
-    [
-     "ugr",
-     "u nizu"
     ]
    ],
    "kisUkupni": false,
@@ -21002,7 +20996,7 @@
         "kis": 0.9,
         "kisPodrum": 1.2,
         "tlMin": null,
-        "tlMax": null,
+        "tlMax": 126.0,
         "gbpMax": 360
        },
        "oblici": [
@@ -21014,7 +21008,8 @@
          "dvoj",
          "dvojna"
         ]
-       ]
+       ],
+       "gbpUkupno": true
       },
       "visob": {
        "naziv": "Višeobiteljska građevina (do 4 stana)",
@@ -21044,7 +21039,8 @@
          "slob",
          "samostojeća"
         ]
-       ]
+       ],
+       "gbpUkupno": true
       }
      },
      "meda": {
@@ -21068,8 +21064,9 @@
      },
      "napomene": [
       "Neizgrađeni dio građevinskog područja naselja: samostojeća čestica široka najmanje 14 m na građevinskom pravcu (čl. 28.).",
-      "Kis u tablici čl. 29. uključuje sve nadzemne i podzemne etaže; aplikacija nadzemni GBP računa iz kisN, a GBP s podrumom iz kis. Potpuno ukopana garaža ne ulazi u GBP (čl. 26.a, 29.).",
-      "Dvojna građevina: čestica najviše 420 m² i najviše 16 m široka; veći dio čestice ne ulazi u izračun i uređuje se kao zelenilo (čl. 28., 29.).",
+      "Na kosom terenu s terasastom gradnjom nadzemni kig smije se povećati za 50 %, ali ukupno ne više od 0,5 (čl. 30.).",
+      "Kis u tablici čl. 29. uključuje sve nadzemne i podzemne etaže; aplikacija nadzemni GBP računa iz kisN, a GBP s podrumom iz kis, oboje ograničeno najvećim ukupnim GBP-om iz tablice. Potpuno ukopana garaža ne ulazi u GBP (čl. 26.a, 29.).",
+      "Dvojna građevina: čestica najviše 16 m široka; dio čestice iznad 420 m² ne ulazi u izračun (kig, kis, zelenilo) i uređuje se kao zelenilo na prirodnom tlu, pa aplikacija tlocrt dvojne kuće računa s najviše 420 m² (čl. 28., 29.).",
       "Građevna čestica smije biti najviše 50 m duga (čl. 22.). Male čestice do 100 m² koje su ostale neizgrađene smatraju se zelenim površinama (čl. 26.).",
       "U pojasu do 20 m od obalne crte smiju se graditi samo infrastrukturne i građevine koje zahtijevaju smještaj na obali (čl. 21.).",
       "Parkiranje: obiteljska najmanje 1,5 mjesta po stanu, ali ne manje od 2; višeobiteljska 1 mjesto po stanu (čl. 27.).",
@@ -21109,17 +21106,8 @@
         "kis": 0.95,
         "kisPodrum": 1.3,
         "tlMin": null,
-        "tlMax": null,
+        "tlMax": 147.0,
         "gbpMax": 360
-       },
-       "ugr": {
-        "minC": 200,
-        "izg": 0.45,
-        "kis": 1.0,
-        "kisPodrum": 1.45,
-        "tlMin": null,
-        "tlMax": null,
-        "gbpMax": 300
        },
        "oblici": [
         [
@@ -21129,12 +21117,9 @@
         [
          "dvoj",
          "dvojna"
-        ],
-        [
-         "ugr",
-         "u nizu"
         ]
-       ]
+       ],
+       "gbpUkupno": true
       },
       "visob": {
        "naziv": "Višeobiteljska građevina (do 4 stana)",
@@ -21165,7 +21150,7 @@
         "kis": 0.75,
         "kisPodrum": 1.0,
         "tlMin": null,
-        "tlMax": null,
+        "tlMax": 105.0,
         "gbpMax": 420
        },
        "oblici": [
@@ -21177,7 +21162,8 @@
          "dvoj",
          "dvojna"
         ]
-       ]
+       ],
+       "gbpUkupno": true
       }
      },
      "meda": {
@@ -21201,8 +21187,10 @@
      },
      "napomene": [
       "Pretežito izgrađeni dio: zamjenska gradnja i interpolacija na manjoj čestici, ali ne manjoj od 100 m², uz poštivanje kig-a i udaljenosti (čl. 32.).",
-      "Kis u tablici čl. 29. uključuje sve nadzemne i podzemne etaže; aplikacija nadzemni GBP računa iz kisN, a GBP s podrumom iz kis. Potpuno ukopana garaža ne ulazi u GBP (čl. 26.a, 29.).",
-      "Dvojna građevina: čestica najviše 420 m² i najviše 16 m široka; veći dio čestice ne ulazi u izračun i uređuje se kao zelenilo (čl. 28., 29.).",
+      "Građevine u nizu dopuštene su samo u području tradicijske gradnje Butina i Luke (čl. 28.), pa ih ovdje aplikacija ne nudi; vidi to područje.",
+      "Na kosom terenu s terasastom gradnjom nadzemni kig smije se povećati za 50 %, ali ukupno ne više od 0,5 (čl. 30.).",
+      "Kis u tablici čl. 29. uključuje sve nadzemne i podzemne etaže; aplikacija nadzemni GBP računa iz kisN, a GBP s podrumom iz kis, oboje ograničeno najvećim ukupnim GBP-om iz tablice. Potpuno ukopana garaža ne ulazi u GBP (čl. 26.a, 29.).",
+      "Dvojna građevina: čestica najviše 16 m široka; dio čestice iznad 420 m² ne ulazi u izračun (kig, kis, zelenilo) i uređuje se kao zelenilo na prirodnom tlu, pa aplikacija tlocrt dvojne kuće računa s najviše 420 m² (čl. 28., 29.).",
       "Građevna čestica smije biti najviše 50 m duga (čl. 22.). Male čestice do 100 m² koje su ostale neizgrađene smatraju se zelenim površinama (čl. 26.).",
       "U pojasu do 20 m od obalne crte smiju se graditi samo infrastrukturne i građevine koje zahtijevaju smještaj na obali (čl. 21.).",
       "Parkiranje: obiteljska najmanje 1,5 mjesta po stanu, ali ne manje od 2; višeobiteljska 1 mjesto po stanu (čl. 27.).",
@@ -21212,11 +21200,11 @@
     },
     "butina": {
      "tipovi": null,
-     "drugaZona": "Ambijentalno vrijedno područje Butina i Luke (gusto izgrađeni dio): za rekonstrukciju i zamjensku gradnju kig do 0,4, kis do 1,6, nadzemno do 1,2, nadzemna etažnost do E=3, zelenilo na prirodnom tlu 30 %; postojeći veći pokazatelji ne smiju se pogoršavati (čl. 32., 102.). Nova gradnja u nizu moguća je samo kao obiteljska (čl. 28.). Izračun nove kuće se ne radi."
+     "drugaZona": "Ambijentalno vrijedno područje Butina i Luke (gusto izgrađeni dio): za rekonstrukciju i zamjensku gradnju kig do 0,4, kis do 1,6, nadzemno do 1,2, nadzemna etažnost do E=3, zelenilo na prirodnom tlu 30 %; postojeći veći pokazatelji ne smiju se pogoršavati (čl. 32., 102.). Građevine u nizu mogu se graditi samo kao obiteljske, u pretežito izgrađenom dijelu tradicijske gradnje Butina i Luke između ulice i mora; čestica za niz najviše 300 m² i 10 m široka, a prema tablici čl. 29. najmanje 200 m², kig 0,45, kis 1,45, nadzemno 1,0, GBP do 300 m² (čl. 28., 29.). Izračun se ovdje ne radi jer područje određuje karta 4."
     },
     "staroSelo": {
      "tipovi": null,
-     "drugaZona": "Zaštićena ruralna cjelina Staro selo: obvezna je konzervatorska podloga, a zahvati su prema uvjetima nadležnog konzervatorskog odjela (čl. 97.). Izračun se ne radi."
+     "drugaZona": "Zaštićena ruralna cjelina Staro selo: za nju je obvezna izrada konzervatorske podloge (čl. 97.); zahvati ovise i o uvjetima nadležnog konzervatorskog tijela prema propisima o zaštiti kulturnih dobara. Izračun se ne radi."
     },
     "podraduc": {
      "tipovi": null,
@@ -21269,7 +21257,7 @@
       "kis": 0.9,
       "kisPodrum": 1.2,
       "tlMin": null,
-      "tlMax": null,
+      "tlMax": 126.0,
       "gbpMax": 360
      },
      "oblici": [
@@ -21281,7 +21269,8 @@
        "dvoj",
        "dvojna"
       ]
-     ]
+     ],
+     "gbpUkupno": true
     },
     "visob": {
      "naziv": "Višeobiteljska građevina (do 4 stana)",
@@ -21311,7 +21300,8 @@
        "slob",
        "samostojeća"
       ]
-     ]
+     ],
+     "gbpUkupno": true
     }
    },
    "meda": {
@@ -21337,8 +21327,8 @@
     "napomena": "Čestica mora imati pristup na prometnu površinu; iznimno preko susjedne čestice širine najmanje 3,0 m uz pravo služnosti (čl. 24.). Kolni pristup najviše 4,0 m ulične fronte (čl. 25.)."
    },
    "napomene": [
-    "Kis u tablici čl. 29. uključuje sve nadzemne i podzemne etaže; aplikacija nadzemni GBP računa iz kisN, a GBP s podrumom iz kis. Potpuno ukopana garaža ne ulazi u GBP (čl. 26.a, 29.).",
-    "Dvojna građevina: čestica najviše 420 m² i najviše 16 m široka; veći dio čestice ne ulazi u izračun i uređuje se kao zelenilo (čl. 28., 29.).",
+    "Kis u tablici čl. 29. uključuje sve nadzemne i podzemne etaže; aplikacija nadzemni GBP računa iz kisN, a GBP s podrumom iz kis, oboje ograničeno najvećim ukupnim GBP-om iz tablice. Potpuno ukopana garaža ne ulazi u GBP (čl. 26.a, 29.).",
+    "Dvojna građevina: čestica najviše 16 m široka; dio čestice iznad 420 m² ne ulazi u izračun (kig, kis, zelenilo) i uređuje se kao zelenilo na prirodnom tlu, pa aplikacija tlocrt dvojne kuće računa s najviše 420 m² (čl. 28., 29.).",
     "Građevna čestica smije biti najviše 50 m duga (čl. 22.). Male čestice do 100 m² koje su ostale neizgrađene smatraju se zelenim površinama (čl. 26.).",
     "U pojasu do 20 m od obalne crte smiju se graditi samo infrastrukturne i građevine koje zahtijevaju smještaj na obali (čl. 21.).",
     "Parkiranje: obiteljska najmanje 1,5 mjesta po stanu, ali ne manje od 2; višeobiteljska 1 mjesto po stanu (čl. 27.).",
@@ -21374,7 +21364,7 @@
     "sn": "Službeni vjesnik Općine Pirovac 10/24 (obuhvaća izvorni plan i I.–IV. izmjene; IV. izmjene: Sl. vjesnik Općine Pirovac 4/24)",
     "url": "https://pirovac.hr/prostorni-plan-2/",
     "pdf": "https://pirovac.hr/wp-content/dokumenti/2024/sluzbenivijesnik/SLU%C5%BDBENI%20VJESNIK%20Op%C4%87ine%20Pirovac%2010-24.pdf",
-    "status": "na snazi; novi PPUO Pirovac je u izradi (javna rasprava)",
+    "status": "pročišćeni tekst odredbi (10/24) obuhvaća izmjene do IV. (4/24); pravno vrijede odluke objavljene u glasilima. Prema stranici Općine novi PPUO je u izradi.",
     "provjera": "Čl. 16.–38., 103. pročišćenog teksta (PDF koji je korisnik preuzeo, tekst izvučen strojno), 30. 11. 2026.",
     "pravna_provjera": {
      "status": "NIJE_POTVRDENO",
@@ -21890,7 +21880,8 @@
       "Čestica mora imati kolni pristup na prometnu površinu široku najmanje 5,0 m (u izgrađenom dijelu 3,0 m), priključak na kanalizaciju, vodu i struju te parkiranje na čestici (čl. 19., 21.).",
       "U pojasu do 25 m od obalne crte u naselju Pirovac grade se samo infrastrukturne i građevine koje zahtijevaju smještaj na obali; bazeni i sunčališta su dopušteni (čl. 19.).",
       "Pomoćne građevine do 50 m² GBP, visina do 4,0 m, od međe najmanje 3,0 m (iznimno 1,0 m bez otvora); uračunavaju se u kig i kis (čl. 35.). Bazen se ne uračunava, od međe najmanje 2,0 m (čl. 38.).",
-      "Krov kosi 20–35°, sljeme paralelno sa slojnicama ili ulicom (čl. 28.); ograda do 1,50 m (čl. 25.); odnos širine i dužine nove građevine najviše 1:2 (čl. 37.)."
+      "Krov kosi 20–35°, sljeme paralelno sa slojnicama ili ulicom (čl. 28.); ograda do 1,50 m (čl. 25.); odnos širine i dužine nove građevine najviše 1:2 (čl. 37.).",
+      "Regulacijski pravac udaljen je od osi ceste najmanje: državna 10,00 m, županijska 7,50 m, lokalna 4,25 m, nerazvrstana 3,50 m (čl. 22.)."
      ]
     },
     "Mizg": {
@@ -21997,7 +21988,8 @@
       "Čestica mora imati kolni pristup na prometnu površinu široku najmanje 5,0 m (u izgrađenom dijelu 3,0 m), priključak na kanalizaciju, vodu i struju te parkiranje na čestici (čl. 19., 21.).",
       "U pojasu do 25 m od obalne crte u naselju Pirovac grade se samo infrastrukturne i građevine koje zahtijevaju smještaj na obali; bazeni i sunčališta su dopušteni (čl. 19.).",
       "Pomoćne građevine do 50 m² GBP, visina do 4,0 m, od međe najmanje 3,0 m (iznimno 1,0 m bez otvora); uračunavaju se u kig i kis (čl. 35.). Bazen se ne uračunava, od međe najmanje 2,0 m (čl. 38.).",
-      "Krov kosi 20–35°, sljeme paralelno sa slojnicama ili ulicom (čl. 28.); ograda do 1,50 m (čl. 25.); odnos širine i dužine nove građevine najviše 1:2 (čl. 37.)."
+      "Krov kosi 20–35°, sljeme paralelno sa slojnicama ili ulicom (čl. 28.); ograda do 1,50 m (čl. 25.); odnos širine i dužine nove građevine najviše 1:2 (čl. 37.).",
+      "Regulacijski pravac udaljen je od osi ceste najmanje: državna 10,00 m, županijska 7,50 m, lokalna 4,25 m, nerazvrstana 3,50 m (čl. 22.)."
      ]
     },
     "S": {
@@ -22055,12 +22047,14 @@
      },
      "napomene": [
       "Za građevine tlocrta većeg od 150 m² obvezno je rješenje u više smaknutih volumena (čl. 30.).",
+      "Zona S: najmanja širina čestice 16 m na građevinskom pravcu (čl. 30. st. 1.); za rekonstrukciju i zamjenu u izgrađenom dijelu vrijedi čl. 33. st. 3.",
       "Najmanja širina čestice na građevinskom pravcu: niska samostojeća 16 m (izgrađeni dio 10 m), dvojna 13 m (izgrađeni dio 10 m, najviše 16 m), srednja 25 m (izgrađeni dio 18 m) (čl. 31.).",
       "U izgrađenom dijelu pri interpolaciji čestica smije biti 10 % manja po površini i/ili širini od tablice čl. 31. (čl. 33.).",
       "Čestica mora imati kolni pristup na prometnu površinu široku najmanje 5,0 m (u izgrađenom dijelu 3,0 m), priključak na kanalizaciju, vodu i struju te parkiranje na čestici (čl. 19., 21.).",
       "U pojasu do 25 m od obalne crte u naselju Pirovac grade se samo infrastrukturne i građevine koje zahtijevaju smještaj na obali; bazeni i sunčališta su dopušteni (čl. 19.).",
       "Pomoćne građevine do 50 m² GBP, visina do 4,0 m, od međe najmanje 3,0 m (iznimno 1,0 m bez otvora); uračunavaju se u kig i kis (čl. 35.). Bazen se ne uračunava, od međe najmanje 2,0 m (čl. 38.).",
-      "Krov kosi 20–35°, sljeme paralelno sa slojnicama ili ulicom (čl. 28.); ograda do 1,50 m (čl. 25.); odnos širine i dužine nove građevine najviše 1:2 (čl. 37.)."
+      "Krov kosi 20–35°, sljeme paralelno sa slojnicama ili ulicom (čl. 28.); ograda do 1,50 m (čl. 25.); odnos širine i dužine nove građevine najviše 1:2 (čl. 37.).",
+      "Regulacijski pravac udaljen je od osi ceste najmanje: državna 10,00 m, županijska 7,50 m, lokalna 4,25 m, nerazvrstana 3,50 m (čl. 22.)."
      ]
     },
     "Vrulje": {
@@ -22117,13 +22111,15 @@
       "txt": "Najmanje 30% površine građevne čestice treba biti uređeno kao vodopropusna površina (zelenilo na zemlji) u što nije uključena površina parkirališta."
      },
      "napomene": [
-      "Za područje Vrulje propisana je izrada UPU-a (čl. 103.).",
+      "Za područje Vrulje propisana je izrada UPU-a (čl. 103., točka 6.); provjeri u lokacijskoj informaciji može li se akt za građenje izdati prije donošenja UPU-a, pa je izračun dotad samo orijentacijski.",
+      "Zona S – Vrulje: najmanja širina čestice 18 m (čl. 30. st. 2.).",
       "Najmanja širina čestice na građevinskom pravcu: niska samostojeća 16 m (izgrađeni dio 10 m), dvojna 13 m (izgrađeni dio 10 m, najviše 16 m), srednja 25 m (izgrađeni dio 18 m) (čl. 31.).",
       "U izgrađenom dijelu pri interpolaciji čestica smije biti 10 % manja po površini i/ili širini od tablice čl. 31. (čl. 33.).",
       "Čestica mora imati kolni pristup na prometnu površinu široku najmanje 5,0 m (u izgrađenom dijelu 3,0 m), priključak na kanalizaciju, vodu i struju te parkiranje na čestici (čl. 19., 21.).",
       "U pojasu do 25 m od obalne crte u naselju Pirovac grade se samo infrastrukturne i građevine koje zahtijevaju smještaj na obali; bazeni i sunčališta su dopušteni (čl. 19.).",
       "Pomoćne građevine do 50 m² GBP, visina do 4,0 m, od međe najmanje 3,0 m (iznimno 1,0 m bez otvora); uračunavaju se u kig i kis (čl. 35.). Bazen se ne uračunava, od međe najmanje 2,0 m (čl. 38.).",
-      "Krov kosi 20–35°, sljeme paralelno sa slojnicama ili ulicom (čl. 28.); ograda do 1,50 m (čl. 25.); odnos širine i dužine nove građevine najviše 1:2 (čl. 37.)."
+      "Krov kosi 20–35°, sljeme paralelno sa slojnicama ili ulicom (čl. 28.); ograda do 1,50 m (čl. 25.); odnos širine i dužine nove građevine najviše 1:2 (čl. 37.).",
+      "Regulacijski pravac udaljen je od osi ceste najmanje: državna 10,00 m, županijska 7,50 m, lokalna 4,25 m, nerazvrstana 3,50 m (čl. 22.)."
      ]
     },
     "jezgra": {
@@ -22274,7 +22270,7 @@
     "sn": "Službeni glasnik Međimurske županije 16/26 (novi plan, HR-ISPU-PPGO1-02798-R01)",
     "url": "https://katalog.mgipu.hr/details/0c0911c0-9bd5-4f33-9585-0cce32f93c36",
     "pdf": "https://katalog.mgipu.hr/service/api/public/metadata/prilog/0c0911c0-9bd5-4f33-9585-0cce32f93c36/86032",
-    "status": "na snazi od 2026. (donesen 25. 6. 2026., objavljen 29. 6. 2026.)",
+    "status": "na snazi; prema državnom katalogu (eKatalog MGIPU) donesen 25. 6. 2026., objavljen 29. 6. 2026.",
     "provjera": "Čl. 1., 5., 33.–39., 51.–54., 64.–68. odredbi za provedbu (PDF iz državnog kataloga koji je korisnik preuzeo, tekst izvučen strojno), 30. 11. 2026.",
     "pravna_provjera": {
      "status": "NIJE_POTVRDENO",
@@ -22950,7 +22946,7 @@
     ]
    ],
    "granicaIzvor": "Administrativna granica Općine Nedelišće iz OpenStreetMapa (relacija 8593780, © OpenStreetMap suradnici, ODbL), pojednostavljena; uz samu granicu provjeri pripadnost u katastru.",
-   "obuhvatNapomena": "PPUO vrijedi za cijelu Općinu Nedelišće (5.877 ha); granica iz OpenStreetMapa. Provjeri pravilo provedbe za česticu na karti 1.3. „Provedba prostornog plana”.",
+   "obuhvatNapomena": "PPUO vrijedi za cijelu Općinu Nedelišće (prema katalogu 5.877 ha); granica iz OpenStreetMapa. Provjeri pravilo provedbe za česticu na karti 1.3. „Provedba prostornog plana”.",
    "upozorenje": "Pravilo provedbe (S-IG1, M-IG …) odaberi prema karti 1.3. „Provedba prostornog plana”; potvrđuje ga lokacijska informacija Općine.",
    "oblici": [
     [
@@ -23081,16 +23077,15 @@
      },
      "meda": {
       "clanak": "33.",
-      "min": 1,
+      "min": 4,
       "opis": "SS: najmanje 1,0 m od jedne bočne međe i najmanje 4,0 m od suprotne; PU: na jednoj bočnoj međi i najmanje 4,0 m od suprotne; od stražnje međe u pravilu najmanje 10,0 m",
-      "opisIznimka": "Odmak od 4,0 m prema drugoj bočnoj međi i 10,0 m prema stražnjoj aplikacija ne računa; teorijski prostor uzima samo 1,0 m od svih međa.",
+      "opisIznimka": "Teorijski prostor aplikacija računa s 4,0 m od svih međa (strože od 1,0 m prema jednoj bočnoj međi, blaže od 10,0 m prema stražnjoj i 5–7 m prema ulici).",
       "txt": "SS glavna građevina se smješta najmanje 1,0 m udaljeno od jedne bočne međe vlastite građevne čestice i najmanje 4,0 m udaljeno od suprotne bočne međe vlastite građevne čestice",
       "txtBezOtvora": "glavna građevina se u pravilu smješta najmanje 10,0 m udaljeno od stražnje međe vlastite građevne čestice"
      },
      "regulacija": {
       "clanak": "33.",
       "ostale": 5,
-      "razvrstane": 7,
       "opis": "ulično pročelje 5,0–7,0 m od regulacijske linije; u nizu s pročeljima na regulacijskoj liniji obvezno na njoj",
       "txt": "ulično pročelje glavne građevine smješta se najmanje 5,0 m i najviše 7,0 m uvučeno od regulacijske linije"
      },
@@ -23197,16 +23192,15 @@
      },
      "meda": {
       "clanak": "33.",
-      "min": 1,
+      "min": 4,
       "opis": "SS: najmanje 1,0 m od jedne bočne međe i najmanje 4,0 m od suprotne; PU: na jednoj bočnoj međi i najmanje 4,0 m od suprotne; od stražnje međe u pravilu najmanje 10,0 m",
-      "opisIznimka": "Odmak od 4,0 m prema drugoj bočnoj međi i 10,0 m prema stražnjoj aplikacija ne računa; teorijski prostor uzima samo 1,0 m od svih međa.",
+      "opisIznimka": "Teorijski prostor aplikacija računa s 4,0 m od svih međa (strože od 1,0 m prema jednoj bočnoj međi, blaže od 10,0 m prema stražnjoj i 5–7 m prema ulici).",
       "txt": "SS glavna građevina se smješta najmanje 1,0 m udaljeno od jedne bočne međe vlastite građevne čestice i najmanje 4,0 m udaljeno od suprotne bočne međe vlastite građevne čestice",
       "txtBezOtvora": "glavna građevina se u pravilu smješta najmanje 10,0 m udaljeno od stražnje međe vlastite građevne čestice"
      },
      "regulacija": {
       "clanak": "33.",
       "ostale": 5,
-      "razvrstane": 7,
       "opis": "ulično pročelje 5,0–7,0 m od regulacijske linije; u nizu s pročeljima na regulacijskoj liniji obvezno na njoj",
       "txt": "ulično pročelje glavne građevine smješta se najmanje 5,0 m i najviše 7,0 m uvučeno od regulacijske linije"
      },
@@ -23217,13 +23211,12 @@
       "txt": "najmanji udio prirodnog terena na pojedinoj građevnoj čestici iznosi 20% njene površine"
      },
      "napomene": [
-      "Pravilo M-IG ima iste osnovne pokazatelje za individualnu gradnju kao S-IG1 (kig, kis, visina); ostale razlike provjeri u čl. 37. plana.",
+      "Pravilo M-IG ima iste osnovne pokazatelje za individualnu gradnju kao S-IG1 (kig, kis, visina). Nove građevine poljoprivredne namjene nisu dopuštene, postojeće se rekonstruiraju prema uvjetima za pomoćne (čl. 37.); ograde i pomoćne građevine provjeri u čl. 37.",
       "Plan je novi (transformirani) PPUO u sustavu ePlanovi: uvjeti se određuju po „pravilima provedbe” označenima na karti 1.3. „Provedba prostornog plana” (npr. S-IG1, M-IG, M-MJ1); aplikacija ih ne očitava s karte (čl. 5.).",
       "Dvokatnice (tip A3, B3) dopuštene su samo u naselju Nedelišće i samo gdje ih pravilo provedbe predviđa, H=11,0 m (čl. 67.); u ostalim naseljima nisu dopuštene.",
       "U naselju Nedelišće najviša etaža na tipovima A1 i A2 može biti uvučeni kat umjesto potkrovlja ako je susjedna glavna građevina udaljena najmanje 5,0 m (čl. 33.).",
       "Ugrađena gradnja (U) samo iznimno pri rekonstrukciji; nova gradnja u nizu nije dopuštena (čl. 33., 67.).",
       "Na izgrađenom dijelu ruralne strukture rekonstrukcija ili zamjenska gradnja prizemnice (P+Pk, SS ili PU) moguća je na čestici od najmanje 600 m² i 10,0 m širine (čl. 33.). U izgrađenim dijelovima interpolirana čestica A1 i B1 smije biti uža, ali ne uža od 10,0 m (čl. 67.).",
-      "Ulična ograda do 1,5 m (puno podnožje do 0,5 m), ograda prema susjedu do 2,0 m (čl. 33.). Pomoćne građevine: H=3,5 m, Huk=5,0 m, P; poljoprivredne pomoćne H=7,0 m (čl. 33.).",
       "Kolni priključak i priključci na javnu vodoopskrbu i odvodnju obvezni su za svaku građevnu česticu (čl. 33.)."
      ]
     },
@@ -23232,7 +23225,7 @@
       "prizemnica": {
        "naziv": "Prizemnica (tip A1 / B1)",
        "opis": "individualna gradnja (IG), najviše 3 SUC; Po+P+Pk (čl. 33., 67.)",
-       "clanak": "33., 67.",
+       "clanak": "36., 67.",
        "gbpMax": null,
        "etaze": "E=3: Po + P + Pk",
        "visina": 5.0,
@@ -23249,7 +23242,8 @@
         "kis": 1.0,
         "kisPodrum": null,
         "tlMin": null,
-        "tlMax": null
+        "tlMax": null,
+        "maxC": 2000
        },
        "dvoj": {
         "minC": 300,
@@ -23257,7 +23251,8 @@
         "kis": 1.0,
         "kisPodrum": null,
         "tlMin": null,
-        "tlMax": null
+        "tlMax": null,
+        "maxC": 2000
        },
        "oblici": [
         [
@@ -23273,7 +23268,7 @@
       "katnica": {
        "naziv": "Katnica (tip A2 / B2)",
        "opis": "individualna gradnja (IG), najviše 3 SUC; Po+P+1K+Pk (čl. 33., 67.)",
-       "clanak": "33., 67.",
+       "clanak": "36., 67.",
        "gbpMax": null,
        "etaze": "E=4: Po + P + 1K + Pk",
        "visina": 7.0,
@@ -23290,7 +23285,8 @@
         "kis": 1.2,
         "kisPodrum": null,
         "tlMin": null,
-        "tlMax": null
+        "tlMax": null,
+        "maxC": 2000
        },
        "dvoj": {
         "minC": 490,
@@ -23298,7 +23294,8 @@
         "kis": 1.2,
         "kisPodrum": null,
         "tlMin": null,
-        "tlMax": null
+        "tlMax": null,
+        "maxC": 2000
        },
        "oblici": [
         [
@@ -23313,18 +23310,17 @@
       }
      },
      "meda": {
-      "clanak": "33.",
-      "min": 1,
-      "opis": "SS: najmanje 1,0 m od jedne bočne međe i najmanje 4,0 m od suprotne; PU: na jednoj bočnoj međi i najmanje 4,0 m od suprotne; od stražnje međe u pravilu najmanje 10,0 m",
-      "opisIznimka": "Odmak od 4,0 m prema drugoj bočnoj međi i 10,0 m prema stražnjoj aplikacija ne računa; teorijski prostor uzima samo 1,0 m od svih međa.",
+      "clanak": "36.",
+      "min": 4,
+      "opis": "SS: najmanje 1,0 m od jedne bočne međe i najmanje 4,0 m od suprotne; PU: na jednoj bočnoj međi i najmanje 4,0 m od suprotne (čl. 36.)",
+      "opisIznimka": "Teorijski prostor aplikacija računa s 4,0 m od svih međa (strože od 1,0 m prema jednoj bočnoj međi).",
       "txt": "SS glavna građevina se smješta najmanje 1,0 m udaljeno od jedne bočne međe vlastite građevne čestice i najmanje 4,0 m udaljeno od suprotne bočne međe vlastite građevne čestice",
-      "txtBezOtvora": "glavna građevina se u pravilu smješta najmanje 10,0 m udaljeno od stražnje međe vlastite građevne čestice"
+      "txtBezOtvora": "PU glavna građevina se smješta na jednoj bočnoj međi vlastite građevne čestice i najmanje 4,0 m udaljeno od suprotne bočne međe vlastite građevne čestice."
      },
      "regulacija": {
-      "clanak": "33.",
+      "clanak": "36.",
       "ostale": 5,
-      "razvrstane": 7,
-      "opis": "ulično pročelje 5,0–7,0 m od regulacijske linije; u nizu s pročeljima na regulacijskoj liniji obvezno na njoj",
+      "opis": "ulično pročelje 5,0–7,0 m od regulacijske linije; izuzetno se građevinski pravac usklađuje sa susjednim građevinama u uličnom nizu",
       "txt": "ulično pročelje glavne građevine smješta se najmanje 5,0 m i najviše 7,0 m uvučeno od regulacijske linije"
      },
      "zelenilo": {
@@ -23334,23 +23330,19 @@
       "txt": "najmanji udio prirodnog terena na pojedinoj građevnoj čestici iznosi 20% njene površine"
      },
      "napomene": [
-      "Pravilo S-IG3 ima iste osnovne pokazatelje za individualnu gradnju kao S-IG1 (kig, kis, visina); ostale razlike provjeri u čl. 36. plana.",
+      "Pravilo S-IG3 (čl. 36.): iste osnovne pokazatelje za individualnu gradnju kao S-IG1 (kig, kis, visina); najveća građevna čestica 2.000 m²; ostale uvjete (ograde, pomoćne građevine, priključci) provjeri u čl. 36.",
       "Plan je novi (transformirani) PPUO u sustavu ePlanovi: uvjeti se određuju po „pravilima provedbe” označenima na karti 1.3. „Provedba prostornog plana” (npr. S-IG1, M-IG, M-MJ1); aplikacija ih ne očitava s karte (čl. 5.).",
-      "Dvokatnice (tip A3, B3) dopuštene su samo u naselju Nedelišće i samo gdje ih pravilo provedbe predviđa, H=11,0 m (čl. 67.); u ostalim naseljima nisu dopuštene.",
-      "U naselju Nedelišće najviša etaža na tipovima A1 i A2 može biti uvučeni kat umjesto potkrovlja ako je susjedna glavna građevina udaljena najmanje 5,0 m (čl. 33.).",
       "Ugrađena gradnja (U) samo iznimno pri rekonstrukciji; nova gradnja u nizu nije dopuštena (čl. 33., 67.).",
-      "Na izgrađenom dijelu ruralne strukture rekonstrukcija ili zamjenska gradnja prizemnice (P+Pk, SS ili PU) moguća je na čestici od najmanje 600 m² i 10,0 m širine (čl. 33.). U izgrađenim dijelovima interpolirana čestica A1 i B1 smije biti uža, ali ne uža od 10,0 m (čl. 67.).",
-      "Ulična ograda do 1,5 m (puno podnožje do 0,5 m), ograda prema susjedu do 2,0 m (čl. 33.). Pomoćne građevine: H=3,5 m, Huk=5,0 m, P; poljoprivredne pomoćne H=7,0 m (čl. 33.).",
-      "Kolni priključak i priključci na javnu vodoopskrbu i odvodnju obvezni su za svaku građevnu česticu (čl. 33.)."
+      "Na izgrađenom dijelu ruralne strukture rekonstrukcija ili zamjenska gradnja prizemnice (P+Pk, SS ili PU) moguća je na čestici od najmanje 600 m² i 10,0 m širine (čl. 33.). U izgrađenim dijelovima interpolirana čestica A1 i B1 smije biti uža, ali ne uža od 10,0 m (čl. 67.)."
      ]
     },
     "SIG2": {
      "tipovi": null,
-     "drugaZona": "Pravila S-IG2 i S-IG2-EX: čestice s postojećim poljoprivrednim domaćinstvima (farme) odnosno s ekstenzivnim uzgojem i ugostiteljsko-turističkim uslugama; posebni uvjeti smještaja, za S-IG2-EX kig 0,4 do 2.500 m² i 0,2 iznad, kis 0,6 (čl. 34., 35.). Izračun se ne radi."
+     "drugaZona": "Pravila S-IG2 i S-IG2-EX: čestice s postojećim poljoprivrednim domaćinstvima (farme) odnosno s ekstenzivnim uzgojem i ugostiteljsko-turističkim uslugama. S-IG2 za individualnu gradnju ima iste pokazatelje kao S-IG1 (kig 0,4, kis 1,0 odnosno 1,2), uz posebne uvjete smještaja; S-IG2-EX ima kig 0,4 do 2.500 m² i 0,2 iznad, kis 0,6, odmak 10,0 m od regulacije i 4,0 m od ostalih međa (čl. 34., 35.). Izračun se ne radi."
     },
     "MMJ": {
      "tipovi": null,
-     "drugaZona": "Pravila M-MJ1 i M-MJ2 (mješovita, višejedinična gradnja): tipovi čestica D, E, F za višejediničnu gradnju (MV, SV, VV), kig 0,3, kis 0,8–1,0, H=7,0 m (čl. 38., 39., 68.). Ovaj alat računa samo individualnu kuću."
+     "drugaZona": "Pravila M-MJ1 i M-MJ2 (mješovita gradnja): M-MJ1 dopušta individualnu gradnju (tipovi A1–C3, kis 1,0 odnosno 1,2) i manju višejediničnu gradnju (MV, kis 0,8 odnosno 1,0); M-MJ2 srednju i veću višejediničnu gradnju (tipovi D2, D3, E2, kig 0,3, kis 0,8 odnosno 1,0, H=7,0 m) (čl. 38., 39., 68.). Visine pojedinih tipova u M-MJ1 provjeri u čl. 38. Izračun se ovdje ne radi."
     },
     "UPU": {
      "tipovi": null,
@@ -23450,16 +23442,15 @@
    },
    "meda": {
     "clanak": "33.",
-    "min": 1,
+    "min": 4,
     "opis": "SS: najmanje 1,0 m od jedne bočne međe i najmanje 4,0 m od suprotne; PU: na jednoj bočnoj međi i najmanje 4,0 m od suprotne; od stražnje međe u pravilu najmanje 10,0 m",
-    "opisIznimka": "Odmak od 4,0 m prema drugoj bočnoj međi i 10,0 m prema stražnjoj aplikacija ne računa; teorijski prostor uzima samo 1,0 m od svih međa.",
+    "opisIznimka": "Teorijski prostor aplikacija računa s 4,0 m od svih međa (strože od 1,0 m prema jednoj bočnoj međi, blaže od 10,0 m prema stražnjoj i 5–7 m prema ulici).",
     "txt": "SS glavna građevina se smješta najmanje 1,0 m udaljeno od jedne bočne međe vlastite građevne čestice i najmanje 4,0 m udaljeno od suprotne bočne međe vlastite građevne čestice",
     "txtBezOtvora": "glavna građevina se u pravilu smješta najmanje 10,0 m udaljeno od stražnje međe vlastite građevne čestice"
    },
    "regulacija": {
     "clanak": "33.",
     "ostale": 5,
-    "razvrstane": 7,
     "opis": "ulično pročelje 5,0–7,0 m od regulacijske linije; u nizu s pročeljima na regulacijskoj liniji obvezno na njoj",
     "txt": "ulično pročelje glavne građevine smješta se najmanje 5,0 m i najviše 7,0 m uvučeno od regulacijske linije"
    },

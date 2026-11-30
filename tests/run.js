@@ -4321,7 +4321,7 @@ async function klizTests(){
 async function cetiriGradaTests(){
   const SL=[
     {k:"CAKOVEC",lon:16.4339,lat:46.3846,kod:"GUP Čakovec",zona:"IG",tip:"prizemna",tl:288,gbp:null,txt:/7,0 m/,druga:"VS",drugaTxt:/čl\. 71\./},
-    {k:"MURTER",lon:15.5880,lat:43.8200,kod:"PPUO Murter-Kornati",zona:"neizg",tip:"obit",tl:216,gbp:400,txt:/7,5 m/,druga:"staroSelo",drugaTxt:/konzervatorska podloga/},
+    {k:"MURTER",lon:15.5880,lat:43.8200,kod:"PPUO Murter-Kornati",zona:"neizg",tip:"obit",tl:216,gbp:400,txt:/7,5 m/,druga:"staroSelo",drugaTxt:/konzervatorske podloge/},
     {k:"PIROVAC",lon:15.6650,lat:43.8190,kod:"PPUO Pirovac",zona:"Mneizg",tip:"niska",tl:216,gbp:400,txt:/veća od najveće/,druga:"jezgra",drugaTxt:/Po\(S\)\+Pr\+2/},
     {k:"NEDELISCE",lon:16.3800,lat:46.3770,kod:"PPUO Nedelišće",zona:"SIG1",tip:"prizemnica",tl:288,gbp:720,txt:/H=5,0 m|5,0 m/,druga:"UPU",drugaTxt:/čl\. 52\./}];
   for(const S of SL){
@@ -4336,6 +4336,10 @@ async function cetiriGradaTests(){
     ok(new RegExp(S.kod.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).test(txt(w,"sheet"))&&w.__krkCalc===null,"Četiri grada: "+S.k+" – bez odabira područja nema izračuna");
     setv(w,"krkZona",S.zona,"change"); setv(w,"krkTip",S.tip,"change"); const C=w.__krkCalc, t=txt(w,"sheet");
     ok(C&&C.plan===S.kod&&Math.abs(C.tl-S.tl)<0.6&&(S.gbp==null?C.gbpN==null:Math.abs(C.gbpN-S.gbp)<0.6)&&S.txt.test(t),"Četiri grada: "+S.k+" "+S.zona+"/"+S.tip+" → tlocrt "+S.tl+" m², GBP "+(S.gbp==null?"se ne računa":S.gbp+" m²")+" ("+(C&&Math.round(C.tl))+"/"+(C&&C.gbpN)+")");
+    if(S.k==="MURTER"){ setv(w,"krkZona","izg","change"); setv(w,"krkTip","obit","change"); setv(w,"krkOblik","dvoj","change"); const D=w.__krkCalc;
+      ok(D&&Math.abs(D.tl-147)<0.6&&Math.abs(D.gbpN-360)<0.6&&Math.abs(D.gbpP-360)<0.6&&!E("RULES_KRK").hrGradovi.MURTER.zoneSet.izg.tipovi.obit.ugr,"Murter, dvojna obiteljska u izgrađenom dijelu (čl. 29.): tlocrt s najviše 420 m² × 0,35 = 147 m², GBP nadzemno i s podrumom najviše 360 m²; niz se ne nudi izvan Butine i Luke ("+(D&&[Math.round(D.tl),D.gbpN,D.gbpP])+")"); }
+    if(S.k==="NEDELISCE"){ const N=E("RULES_KRK").hrGradovi.NEDELISCE; ok(N.zoneSet.SIG3.tipovi.prizemnica.slob.maxC===2000&&N.meda.min===4&&N.regulacija.razvrstane==null&&!/uvučeni kat/.test(N.zoneSet.SIG3.napomene.join(" ")),"Nedelišće: S-IG3 najveća čestica 2.000 m², teorijski odmak 4 m, bez lažnog drugog scenarija regulacije, bez napomena iz S-IG1"); }
+    if(S.k==="CAKOVEC") ok(E("RULES_KRK").hrGradovi.CAKOVEC.regulacija.razvrstane==null,"Čakovec: 10 m je najveća udaljenost pravca, ne drugi scenarij regulacije");
     setv(w,"krkZona",S.druga,"change"); ok(w.__krkCalc===null&&S.drugaTxt.test(txt(w,"sheet")),"Četiri grada: "+S.k+" "+S.druga+" – bez izračuna, s objašnjenjem");
     ok(errs.length===0,"bez JS grešaka ("+S.k+"): "+errs.join(" | "));
   }
