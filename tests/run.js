@@ -4317,7 +4317,34 @@ async function klizTests(){
   ok(errs.length===0,"bez JS grešaka (klizišta): "+errs.join(" | "));
 }
 
-netTests().then(skenKrkTests).then(skenSplitTests).then(postojeceTests).then(zonaOsijekTests).then(osijekTests).then(sgTests).then(zonaBojaTests).then(zadarTests).then(zelinaTests).then(klizTests).then(splitTests).then(dkpwTests).then(primjerTests).then(pkatTests).then(krovTests).then(ispuZupTests).then(tri3dTests).then(montazneTests).then(piTests).then(uzTests).then(krkBrojTests).then(infraTests).then(zgOssTests).then(hrTests).then(pgzTests).then(ispuTests).then(krkTests).then(aiTests).then(projTests).then(investTests).then(gpTests).then(sazTests).then(adrTests).then(pristTests).then(okuTests).then(zg3dTests).then(skicaTests).then(katTests).then(ai2Tests).then(sunTests).then(pvLiveTests).then(svTests).then(rizTests).then(arTests).then(iskTests).then(optTests).then(modTests).then(ptnTests).then(ppvTests).then(ighTests).then(skenTests).then(pravnaTests).then(formulaTests).then(geoTests).then(k73576Tests).then(upu2PravnaTests).then(napTests).then(izvTests).then(dosTests).then(pristupTests).then(presudaTests).then(spojTests).then(linkCTests).then(pouzdanostTests).then(()=>{
+// Čakovec (GUP), Murter, Pirovac, Nedelišće: granice iz OSM-a, odabir područja, izračun na čestici 30 × 24 m = 720 m²
+async function cetiriGradaTests(){
+  const SL=[
+    {k:"CAKOVEC",lon:16.4339,lat:46.3846,kod:"GUP Čakovec",zona:"IG",tip:"prizemna",tl:288,gbp:null,txt:/7,0 m/,druga:"VS",drugaTxt:/čl\. 71\./},
+    {k:"MURTER",lon:15.5880,lat:43.8200,kod:"PPUO Murter-Kornati",zona:"neizg",tip:"obit",tl:216,gbp:400,txt:/7,5 m/,druga:"staroSelo",drugaTxt:/konzervatorska podloga/},
+    {k:"PIROVAC",lon:15.6650,lat:43.8190,kod:"PPUO Pirovac",zona:"Mneizg",tip:"niska",tl:216,gbp:400,txt:/veća od najveće/,druga:"jezgra",drugaTxt:/Po\(S\)\+Pr\+2/},
+    {k:"NEDELISCE",lon:16.3800,lat:46.3770,kod:"PPUO Nedelišće",zona:"SIG1",tip:"prizemnica",tl:288,gbp:720,txt:/H=5,0 m|5,0 m/,druga:"UPU",drugaTxt:/čl\. 52\./}];
+  for(const S of SL){
+    const {w,errs}=boot(); const E=x=>w.eval(x), tick=ms=>new Promise(r=>setTimeout(r,ms));
+    const [E0,N0]=E("tmFwd")(S.lon,S.lat), ring=[[E0-15,N0-12],[E0+15,N0-12],[E0+15,N0+12],[E0-15,N0+12],[E0-15,N0-12]];
+    w.fetch=(u)=>{u=String(u); const r=b=>Promise.resolve({ok:true,status:200,json:()=>Promise.resolve(b),text:()=>Promise.resolve("")});
+      if(/wms1-gs-oss\.uredjenazemlja\.hr/.test(u)&&/GetFeatureInfo/.test(u)) return r({type:"FeatureCollection",features:[{type:"Feature",geometry:{type:"Polygon",coordinates:[ring]},properties:{CESTICA_ID:777001,BROJ_CESTICE:"55/2",MATICNI_BROJ_KO:999003,POVRSINA_GRAFICKA:720,POVRSINA_ATRIBUTNA:720}}]});
+      return Promise.resolve({ok:false,status:404,json:()=>Promise.resolve(null),text:()=>Promise.resolve(""),arrayBuffer:()=>Promise.resolve(new ArrayBuffer(0))}); };
+    const G=E("RULES_KRK").hrGradovi[S.k], H=E("hrGrad")({lat:S.lat,lng:S.lon});
+    ok(H&&H.k===S.k&&E("regionOf")({lat:S.lat,lng:S.lon})==="hr"&&G.granica.length>50&&/OpenStreetMap/.test(G.granicaIzvor)&&G.izvor.pravna_provjera.status==="NIJE_POTVRDENO","Četiri grada: "+S.k+" prepoznat po granici, regija HR, pravila nisu pravno potvrđena");
+    await E("inspect")({lat:S.lat,lng:S.lon}); await tick(200);
+    ok(new RegExp(S.kod.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).test(txt(w,"sheet"))&&w.__krkCalc===null,"Četiri grada: "+S.k+" – bez odabira područja nema izračuna");
+    setv(w,"krkZona",S.zona,"change"); setv(w,"krkTip",S.tip,"change"); const C=w.__krkCalc, t=txt(w,"sheet");
+    ok(C&&C.plan===S.kod&&Math.abs(C.tl-S.tl)<0.6&&(S.gbp==null?C.gbpN==null:Math.abs(C.gbpN-S.gbp)<0.6)&&S.txt.test(t),"Četiri grada: "+S.k+" "+S.zona+"/"+S.tip+" → tlocrt "+S.tl+" m², GBP "+(S.gbp==null?"se ne računa":S.gbp+" m²")+" ("+(C&&Math.round(C.tl))+"/"+(C&&C.gbpN)+")");
+    setv(w,"krkZona",S.druga,"change"); ok(w.__krkCalc===null&&S.drugaTxt.test(txt(w,"sheet")),"Četiri grada: "+S.k+" "+S.druga+" – bez izračuna, s objašnjenjem");
+    ok(errs.length===0,"bez JS grešaka ("+S.k+"): "+errs.join(" | "));
+  }
+  // granice se ne preklapaju: točka u Čakovcu nije Nedelišće i obrnuto
+  {const {w}=boot(); const H1=w.eval("hrGrad")({lat:46.3846,lng:16.4339}), H2=w.eval("hrGrad")({lat:46.3770,lng:16.3800});
+   ok(H1.k==="CAKOVEC"&&H2.k==="NEDELISCE","Četiri grada: susjedni Čakovec i Nedelišće razlikuju se po granici (okviri se preklapaju)");}
+}
+
+netTests().then(skenKrkTests).then(skenSplitTests).then(postojeceTests).then(zonaOsijekTests).then(osijekTests).then(sgTests).then(zonaBojaTests).then(zadarTests).then(zelinaTests).then(klizTests).then(cetiriGradaTests).then(splitTests).then(dkpwTests).then(primjerTests).then(pkatTests).then(krovTests).then(ispuZupTests).then(tri3dTests).then(montazneTests).then(piTests).then(uzTests).then(krkBrojTests).then(infraTests).then(zgOssTests).then(hrTests).then(pgzTests).then(ispuTests).then(krkTests).then(aiTests).then(projTests).then(investTests).then(gpTests).then(sazTests).then(adrTests).then(pristTests).then(okuTests).then(zg3dTests).then(skicaTests).then(katTests).then(ai2Tests).then(sunTests).then(pvLiveTests).then(svTests).then(rizTests).then(arTests).then(iskTests).then(optTests).then(modTests).then(ptnTests).then(ppvTests).then(ighTests).then(skenTests).then(pravnaTests).then(formulaTests).then(geoTests).then(k73576Tests).then(upu2PravnaTests).then(napTests).then(izvTests).then(dosTests).then(pristupTests).then(presudaTests).then(spojTests).then(linkCTests).then(pouzdanostTests).then(()=>{
   console.log(`\n${pass} prošlo, ${fail} palo`);
   if(fails.length){console.log("PALO:\n - "+fails.join("\n - ")); process.exit(1)}
 });
